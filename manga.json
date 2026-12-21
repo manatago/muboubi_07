@@ -1,0 +1,22 @@
+{
+  "pages": [
+    {
+      "id": "page_dc74d84e0bdf4d948eed",
+      "name": "001",
+      "pageWidth": 840,
+      "pageHeight": 1188,
+      "gridEnabled": false,
+      "gridSize": 24,
+      "panels": [],
+      "bubbles": [],
+      "materials": [],
+      "backgroundColor": "#ffffff",
+      "backgroundOpacity": 1
+    }
+  ],
+  "archivedPages": [],
+  "referenceCharacters": [],
+  "backgroundLibrary": [],
+  "manuscript": "",
+  "chapters": []
+}
