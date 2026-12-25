@@ -120,7 +120,8 @@
           "mangaStamp": 1798193897333,
           "mangaLevel": "mid",
           "imageBrightness": 0.11,
-          "imageContrast": 17
+          "imageContrast": 17,
+          "imageProtrude": false
         },
         {
           "id": "panel_2736d9427c0f4f4ebcd5",
@@ -201,7 +202,8 @@
           "isManga": true,
           "mangaStamp": 1798194085604,
           "mangaLevel": "mid",
-          "imageBrightness": 0.06
+          "imageBrightness": 0.06,
+          "imageProtrude": false
         },
         {
           "id": "panel_17c1127dc6e14740967c",
@@ -281,7 +283,8 @@
           "mangaImagePath": "assets/manga/panel_17c1127dc6e14740967c_main.png",
           "isManga": true,
           "mangaStamp": 1798194300427,
-          "mangaLevel": "mid"
+          "mangaLevel": "mid",
+          "imageProtrude": false
         }
       ],
       "bubbles": [
@@ -508,7 +511,9 @@
           "opacity": 1,
           "isClipped": true,
           "panelId": "panel_25979619bdcd4d1fbd6c",
-          "aboveMosaic": true
+          "aboveMosaic": true,
+          "isGrayscale": false,
+          "grayscaleBrightness": 0
         }
       ],
       "backgroundColor": "#000000",
@@ -595,7 +600,8 @@
           "isManga": true,
           "mangaStamp": 1798194529533,
           "mangaLevel": "weak",
-          "imageBrightness": 0.31
+          "imageBrightness": 0.31,
+          "imageProtrude": false
         },
         {
           "id": "panel_dfe07a00424a4b5b97fa",
@@ -665,7 +671,8 @@
           "isManga": true,
           "mangaStamp": 1798195007876,
           "mangaLevel": "weak",
-          "imageBrightness": 0.23
+          "imageBrightness": 0.23,
+          "imageProtrude": false
         },
         {
           "id": "panel_06f69a2a8b234295ad3e",
@@ -735,7 +742,8 @@
           "isManga": true,
           "mangaStamp": 1798195475775,
           "mangaLevel": "weak",
-          "imageBrightness": 0.17
+          "imageBrightness": 0.17,
+          "imageProtrude": false
         },
         {
           "id": "panel_eb5302fb374b4cf5ac34",
@@ -814,7 +822,8 @@
           "isManga": true,
           "mangaStamp": 1798195770362,
           "mangaLevel": "weak",
-          "imageBrightness": 0.09
+          "imageBrightness": 0.09,
+          "imageProtrude": false
         }
       ],
       "bubbles": [
@@ -1027,7 +1036,8 @@
           "autoFitMode": "off",
           "narrowRatio": 0.3,
           "id": "bubble_a36dfcb004f1457e9b45",
-          "text": "今日は久々の\n三連休初日"
+          "text": "今日は久々の\n三連休初日",
+          "flashFillRadius": 0.55
         }
       ],
       "materials": [],
@@ -1113,7 +1123,8 @@
           "isManga": true,
           "mangaStamp": 1798196188658,
           "mangaLevel": "weak",
-          "imageBrightness": 0.14
+          "imageBrightness": 0.14,
+          "imageProtrude": false
         },
         {
           "id": "panel_573734cda6134559a6cf",
@@ -1178,7 +1189,8 @@
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
-          "imagePath": "assets/images/1798196283408_imgcreate_02335_.png"
+          "imagePath": "assets/images/1798196283408_imgcreate_02335_.png",
+          "imageProtrude": false
         },
         {
           "id": "panel_0b44a56ba41e44fe819e",
@@ -1243,7 +1255,8 @@
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
-          "imagePath": "assets/images/1798198265216_imgcreate_02325_.png"
+          "imagePath": "assets/images/1798198265216_imgcreate_02325_.png",
+          "imageProtrude": false
         }
       ],
       "bubbles": [
@@ -1541,7 +1554,8 @@
           "autoFitMode": "off",
           "narrowRatio": 0.3,
           "id": "bubble_5ac3990528ca45eb942d",
-          "text": "しかも秘境すぎて\nほぼ利用者はいない\nだとか・・・・"
+          "text": "しかも秘境すぎて\nほぼ利用者はいない\nだとか・・・・",
+          "flashFillRadius": 0.55
         },
         {
           "type": "rect",
@@ -1582,7 +1596,8 @@
           "autoFitMode": "off",
           "narrowRatio": 0.3,
           "id": "bubble_6ad6b3edb52644028a2e",
-          "text": "別に人嫌いって\nわけじゃないん\nだけどね・・・"
+          "text": "別に人嫌いって\nわけじゃないん\nだけどね・・・",
+          "flashFillRadius": 0.55
         }
       ],
       "materials": [],
@@ -1614,8 +1629,8 @@
           "offsetB": 0,
           "offsetC": 0,
           "offsetD": 0,
-          "imageX": 0,
-          "imageY": 0,
+          "imageX": 150.5,
+          "imageY": 562,
           "imageScale": 1,
           "imageRotation": 0,
           "imageFlipX": false,
@@ -1635,7 +1650,6 @@
           "fadeDirections": [],
           "isGrayscale": false,
           "grayscaleBrightness": 0,
-          "imageProtrude": false,
           "effectsBehindImage": false,
           "hasSpeedLines": false,
           "speedLineDensity": 120,
@@ -1663,7 +1677,9 @@
           "backgroundImageOpacity": 1,
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
-          "midToneFadeDirections": []
+          "midToneFadeDirections": [],
+          "imagePath": "assets/images/1798198897098_imgcreate_02326_.png",
+          "imageBrightness": 0.19
         },
         {
           "id": "panel_8fb993bece5f477283c9",
@@ -1679,8 +1695,8 @@
           "offsetB": 0,
           "offsetC": 0,
           "offsetD": 0,
-          "imageX": 0,
-          "imageY": 0,
+          "imageX": 271,
+          "imageY": 325,
           "imageScale": 1,
           "imageRotation": 0,
           "imageFlipX": false,
@@ -1698,9 +1714,8 @@
           "rainOpacity": 0.3,
           "sceneNote": "構図: バストアップ、横から\n人物: 俺。中央。汗をにじませ、前を見て黙々と歩く。左向き\n背景: 木の幹と葉、木漏れ日",
           "fadeDirections": [],
-          "isGrayscale": false,
+          "isGrayscale": true,
           "grayscaleBrightness": 0,
-          "imageProtrude": false,
           "effectsBehindImage": false,
           "hasSpeedLines": false,
           "speedLineDensity": 120,
@@ -1728,7 +1743,12 @@
           "backgroundImageOpacity": 1,
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
-          "midToneFadeDirections": []
+          "midToneFadeDirections": [],
+          "imagePath": "assets/images/1798199223247_imgcreate_02330_.png",
+          "mangaImagePath": "assets/manga/panel_8fb993bece5f477283c9_main.png",
+          "isManga": true,
+          "mangaStamp": 1798199235608,
+          "mangaLevel": "weak"
         },
         {
           "id": "panel_3ab346caefd34b6d886d",
@@ -1744,9 +1764,9 @@
           "offsetB": 0,
           "offsetC": 0,
           "offsetD": 0,
-          "imageX": 0,
-          "imageY": 0,
-          "imageScale": 1,
+          "imageX": 229.5,
+          "imageY": 206,
+          "imageScale": 0.537,
           "imageRotation": 0,
           "imageFlipX": false,
           "fadeDirection": "none",
@@ -1765,7 +1785,6 @@
           "fadeDirections": [],
           "isGrayscale": false,
           "grayscaleBrightness": 0,
-          "imageProtrude": false,
           "effectsBehindImage": false,
           "hasSpeedLines": false,
           "speedLineDensity": 120,
@@ -1793,7 +1812,9 @@
           "backgroundImageOpacity": 1,
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
-          "midToneFadeDirections": []
+          "midToneFadeDirections": [],
+          "imagePath": "assets/images/1798199574643_imgcreate_02325__2.png",
+          "imageBrightness": 0.09
         },
         {
           "id": "panel_1df47ca062d848d68d0a",
@@ -1809,9 +1830,9 @@
           "offsetB": 0,
           "offsetC": 0,
           "offsetD": 0,
-          "imageX": 0,
-          "imageY": 0,
-          "imageScale": 1,
+          "imageX": 229.5,
+          "imageY": 206,
+          "imageScale": 1.261,
           "imageRotation": 0,
           "imageFlipX": false,
           "fadeDirection": "none",
@@ -1828,9 +1849,8 @@
           "rainOpacity": 0.3,
           "sceneNote": "構図: 俺の肩越し\n人物: 右手前に俺の肩と後頭部、ハッと止まる。奥の左、道標のそばに小柄な人影。逆光で顔は見えないシルエット\n背景: 木漏れ日の分かれ道",
           "fadeDirections": [],
-          "isGrayscale": false,
+          "isGrayscale": true,
           "grayscaleBrightness": 0,
-          "imageProtrude": false,
           "effectsBehindImage": false,
           "hasSpeedLines": false,
           "speedLineDensity": 120,
@@ -1858,14 +1878,20 @@
           "backgroundImageOpacity": 1,
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
-          "midToneFadeDirections": []
+          "midToneFadeDirections": [],
+          "imagePath": "assets/images/1798200234586_imgcreate_02324__3.png",
+          "mangaImagePath": "assets/manga/panel_1df47ca062d848d68d0a_main.png",
+          "isManga": false,
+          "mangaStamp": 1798200260920,
+          "mangaLevel": "weak",
+          "imageBrightness": 0.19
         }
       ],
       "bubbles": [
         {
           "type": "rounded",
-          "x": 521,
-          "y": 927,
+          "x": 698.6119441508787,
+          "y": 555.3582192144796,
           "width": 93,
           "height": 215,
           "fontSize": 18,
@@ -1889,10 +1915,10 @@
           "deformation": 1,
           "isClipped": false,
           "panelId": "panel_18ce5180e1b04c03a12e",
-          "tailX": 0,
-          "tailY": 0,
-          "tailControlX": 0,
-          "tailControlY": 0,
+          "tailX": -82.08955401931371,
+          "tailY": 65.67163997816431,
+          "tailControlX": -60.44776250513098,
+          "tailControlY": 65.67163997816414,
           "tailWidth": 20,
           "spikeCount": 36,
           "flashLength": 1,
@@ -1907,10 +1933,10 @@
         },
         {
           "type": "rounded",
-          "x": 326,
-          "y": 331,
-          "width": 151,
-          "height": 251,
+          "x": 36.44775491369336,
+          "y": 286.2238818330697,
+          "width": 150.99999999999997,
+          "height": 216.67164273868698,
           "fontSize": 18,
           "fontFamily": "'Hiragino Mincho ProN', 'MS PMincho', serif",
           "lineHeight": 1,
@@ -1932,16 +1958,16 @@
           "deformation": 1,
           "isClipped": false,
           "panelId": "panel_3ab346caefd34b6d886d",
-          "tailX": 0,
-          "tailY": 0,
-          "tailControlX": 0,
-          "tailControlY": 0,
+          "tailX": 92.53731543995359,
+          "tailY": 70.14925179485725,
+          "tailControlX": 61.19403117803385,
+          "tailControlY": 61.19402816147114,
           "tailWidth": 20,
           "spikeCount": 36,
           "flashLength": 1,
           "tailType": "thought",
           "rotation": 0,
-          "autoFitMode": "expand-bubble",
+          "autoFitMode": "off",
           "text": "こっちから先は\n熟練者向け\n……のはず",
           "scriptSpeaker": "俺",
           "id": "bubble_e4fcac213f414ce6b03f",
@@ -1950,10 +1976,10 @@
         },
         {
           "type": "rounded",
-          "x": 441,
-          "y": 880,
-          "width": 36,
-          "height": 143,
+          "x": 414.13432777549764,
+          "y": 714.3283627823578,
+          "width": 77.79104568255944,
+          "height": 142.99999999999994,
           "fontSize": 18,
           "fontFamily": "'Hiragino Mincho ProN', 'MS PMincho', serif",
           "lineHeight": 1,
@@ -1975,8 +2001,8 @@
           "deformation": 1,
           "isClipped": false,
           "panelId": "panel_1df47ca062d848d68d0a",
-          "tailX": 0,
-          "tailY": 0,
+          "tailX": -11.940298766445665,
+          "tailY": -98.5074599672464,
           "tailControlX": 0,
           "tailControlY": 0,
           "tailWidth": 20,
@@ -1984,7 +2010,7 @@
           "flashLength": 1,
           "tailType": "thought",
           "rotation": 0,
-          "autoFitMode": "expand-bubble",
+          "autoFitMode": "off",
           "text": "……ん？",
           "scriptSpeaker": "俺",
           "id": "bubble_370bda81a11342c0a40c",
@@ -2011,18 +2037,18 @@
           "id": "panel_05a303bdfa9744859d6a",
           "type": "trapezoid-v",
           "x": 32,
-          "y": 32,
+          "y": 152,
           "width": 776,
-          "height": 805,
+          "height": 691,
           "rotation": 0,
           "strokeWidth": 1,
           "strokeColor": "#000000",
           "slant": 0,
           "offsetB": -40,
           "offsetC": 40,
-          "offsetD": 0,
-          "imageX": 0,
-          "imageY": 0,
+          "offsetD": -66,
+          "imageX": 395,
+          "imageY": 291,
           "imageScale": 1,
           "imageRotation": 0,
           "imageFlipX": false,
@@ -2049,10 +2075,10 @@
             "left": false
           },
           "fadeDirections": [],
-          "isGrayscale": false,
+          "isGrayscale": true,
           "grayscaleBrightness": 0,
-          "imageProtrude": false,
-          "effectsBehindImage": false,
+          "imageProtrude": true,
+          "effectsBehindImage": true,
           "hasSpeedLines": false,
           "speedLineDensity": 120,
           "speedLineOpacity": 0.85,
@@ -2060,13 +2086,13 @@
           "hasBubbleEffect": false,
           "bubbleEffectDensity": 20,
           "bubbleEffectOpacity": 0.5,
-          "hasDotCircles": false,
-          "dotCircleCount": 8,
-          "dotCircleOpacity": 0.85,
+          "hasDotCircles": true,
+          "dotCircleCount": 24,
+          "dotCircleOpacity": 0.7,
           "dotCircleSeed": 0,
-          "dotCircleSize": 0.5,
-          "dotCircleDensity": 1,
-          "dotCircleColor": "black",
+          "dotCircleSize": 0.8,
+          "dotCircleDensity": 1.9,
+          "dotCircleColor": "light-gray",
           "hasSandStorm": false,
           "sandStormDensity": 0.5,
           "sandStormOpacity": 0.6,
@@ -2074,12 +2100,17 @@
           "gloomLineDensity": 60,
           "gloomLineOpacity": 0.6,
           "gloomLineLength": 0.6,
-          "protrudeBgOpacity": 1,
-          "protrudeBgBlur": 0,
+          "protrudeBgOpacity": 0.75,
+          "protrudeBgBlur": 5,
           "backgroundImageOpacity": 1,
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
-          "midToneFadeDirections": []
+          "midToneFadeDirections": [],
+          "matteShrink": 1,
+          "imagePath": "assets/images/1798200668399_imgcreate_02343__3.png",
+          "protrudeImagePath": "assets/matte/panel_05a303bdfa9744859d6a_person_wand.png",
+          "matteMaskPath": "assets/matte/panel_05a303bdfa9744859d6a_mask_wand.png",
+          "imageMatte": true
         },
         {
           "id": "panel_592927b461ef4881bb69",
@@ -2215,13 +2246,13 @@
       "bubbles": [
         {
           "type": "rounded",
-          "x": 46,
-          "y": 46,
-          "width": 93,
-          "height": 215,
-          "fontSize": 18,
-          "fontFamily": "'Hiragino Mincho ProN', 'MS PMincho', serif",
-          "lineHeight": 1,
+          "x": 32.05223857936011,
+          "y": 10.529850911075982,
+          "width": 167.16418056125661,
+          "height": 273.99999999999994,
+          "fontSize": 23,
+          "fontFamily": "'Yomogi', cursive",
+          "lineHeight": 0.3,
           "letterSpacing": 0,
           "textStrokeColor": "#ffffff",
           "textStrokeWidth": 0,
@@ -2240,8 +2271,8 @@
           "deformation": 1,
           "isClipped": false,
           "panelId": "panel_05a303bdfa9744859d6a",
-          "tailX": 0,
-          "tailY": 0,
+          "tailX": 83.5820913651194,
+          "tailY": 125.37313086740451,
           "tailControlX": 0,
           "tailControlY": 0,
           "tailWidth": 20,
@@ -2249,7 +2280,7 @@
           "flashLength": 1,
           "tailType": "point",
           "rotation": 0,
-          "autoFitMode": "expand-bubble",
+          "autoFitMode": "off",
           "text": "あ、\nこんにちは！",
           "scriptSpeaker": "女子",
           "id": "bubble_77e5e6a1eee644b3aa6b",
