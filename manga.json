@@ -115,13 +115,16 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798193886628_20261224-230706_s1235037976_864aa5.png",
-          "mangaImagePath": "assets/manga/panel_25979619bdcd4d1fbd6c_main.png",
+          "mangaImagePath": "assets/manga/panel_25979619bdcd4d1fbd6c_main_my4bfawqre.png",
           "isManga": true,
-          "mangaStamp": 1798193897333,
-          "mangaLevel": "mid",
+          "mangaStamp": 1798283263997,
+          "mangaLevel": "finish",
           "imageBrightness": 0.11,
           "imageContrast": 17,
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaScale": 1.25390625,
+          "finishKey": "v14|5|light|weak|smooth|0.3|0.63|assets/images/1798193886628_20261224-230706_s1235037976_864aa5.png|assets/matte/panel_25979619bdcd4d1fbd6c_fmask_wand.png",
+          "finishMaskPath": "assets/matte/panel_25979619bdcd4d1fbd6c_fmask_wand.png"
         },
         {
           "id": "panel_2736d9427c0f4f4ebcd5",
@@ -137,7 +140,7 @@
           "offsetB": -40,
           "offsetC": 40,
           "offsetD": 0,
-          "imageX": 492,
+          "imageX": 470,
           "imageY": 112,
           "imageScale": 0.619,
           "imageRotation": 0,
@@ -198,12 +201,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798194057513_imgcreate_02324_.png",
-          "mangaImagePath": "assets/manga/panel_2736d9427c0f4f4ebcd5_main.png",
+          "mangaImagePath": "assets/manga/panel_2736d9427c0f4f4ebcd5_main_my4bfb1en5.png",
           "isManga": true,
-          "mangaStamp": 1798194085604,
-          "mangaLevel": "mid",
+          "mangaStamp": 1798283264165,
+          "mangaLevel": "finish",
           "imageBrightness": 0.06,
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaScale": 1.23828125,
+          "finishKey": "v14|5|light|weak|smooth|0.3|0.62|assets/images/1798194057513_imgcreate_02324_.png|assets/matte/panel_2736d9427c0f4f4ebcd5_fmask_wand.png",
+          "finishMaskPath": "assets/matte/panel_2736d9427c0f4f4ebcd5_fmask_wand.png"
         },
         {
           "id": "panel_17c1127dc6e14740967c",
@@ -280,11 +286,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798194267217_imgcreate_02332_.png",
-          "mangaImagePath": "assets/manga/panel_17c1127dc6e14740967c_main.png",
+          "mangaImagePath": "assets/manga/panel_17c1127dc6e14740967c_main_my4bfb6tnf.png",
           "isManga": true,
-          "mangaStamp": 1798194300427,
-          "mangaLevel": "mid",
-          "imageProtrude": false
+          "mangaStamp": 1798283264360,
+          "mangaLevel": "finish",
+          "imageProtrude": false,
+          "mangaScale": 1.4761513157894737,
+          "finishKey": "v14|5|light|weak|smooth|0.3|0.74|assets/images/1798194267217_imgcreate_02332_.png|assets/matte/panel_17c1127dc6e14740967c_fmask_wand.png",
+          "imageBrightness": 0,
+          "finishMaskPath": "assets/matte/panel_17c1127dc6e14740967c_fmask_wand.png"
         }
       ],
       "bubbles": [
@@ -596,12 +606,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798194512935_imgcreate_02328_.png",
-          "mangaImagePath": "assets/manga/panel_c81ba79b13684ac38264_main.png",
+          "mangaImagePath": "assets/manga/panel_c81ba79b13684ac38264_main_my4bff29rt.png",
           "isManga": true,
-          "mangaStamp": 1798194529533,
-          "mangaLevel": "weak",
+          "mangaStamp": 1798283269381,
+          "mangaLevel": "finish",
           "imageBrightness": 0.31,
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaScale": 2,
+          "finishKey": "v14|5|light|weak|smooth|0.3|1|assets/images/1798194512935_imgcreate_02328_.png|assets/matte/panel_c81ba79b13684ac38264_fmask_wand.png",
+          "finishMaskPath": "assets/matte/panel_c81ba79b13684ac38264_fmask_wand.png"
         },
         {
           "id": "panel_dfe07a00424a4b5b97fa",
@@ -667,12 +680,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798194801851_imgcreate_02343_.png",
-          "mangaImagePath": "assets/manga/panel_dfe07a00424a4b5b97fa_main.png",
+          "mangaImagePath": "assets/manga/panel_dfe07a00424a4b5b97fa_main_my4bff6nx2.png",
           "isManga": true,
-          "mangaStamp": 1798195007876,
-          "mangaLevel": "weak",
+          "mangaStamp": 1798283269536,
+          "mangaLevel": "finish",
           "imageBrightness": 0.23,
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaScale": 1.044407894736842,
+          "finishKey": "v14|5|light|weak|smooth|0.3|0.52|assets/images/1798194801851_imgcreate_02343_.png|assets/matte/panel_dfe07a00424a4b5b97fa_fmask_wand.png",
+          "finishMaskPath": "assets/matte/panel_dfe07a00424a4b5b97fa_fmask_wand.png"
         },
         {
           "id": "panel_06f69a2a8b234295ad3e",
@@ -738,12 +754,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798195405769_imgcreate_02324__2.png",
-          "mangaImagePath": "assets/manga/panel_06f69a2a8b234295ad3e_main.png",
+          "mangaImagePath": "assets/manga/panel_06f69a2a8b234295ad3e_main_my4bffa9fb.png",
           "isManga": true,
-          "mangaStamp": 1798195475775,
-          "mangaLevel": "weak",
+          "mangaStamp": 1798283269671,
+          "mangaLevel": "finish",
           "imageBrightness": 0.17,
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaScale": 0.7939453125,
+          "finishKey": "v14|5|light|weak|smooth|0.3|0.4|assets/images/1798195405769_imgcreate_02324__2.png|assets/matte/panel_06f69a2a8b234295ad3e_fmask_wand.png",
+          "finishMaskPath": "assets/matte/panel_06f69a2a8b234295ad3e_fmask_wand.png"
         },
         {
           "id": "panel_eb5302fb374b4cf5ac34",
@@ -818,12 +837,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798195762150_imgcreate_02343__2.png",
-          "mangaImagePath": "assets/manga/panel_eb5302fb374b4cf5ac34_main.png",
+          "mangaImagePath": "assets/manga/panel_eb5302fb374b4cf5ac34_main_my4bffgbjb.png",
           "isManga": true,
-          "mangaStamp": 1798195770362,
-          "mangaLevel": "weak",
+          "mangaStamp": 1798283269887,
+          "mangaLevel": "finish",
           "imageBrightness": 0.09,
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaScale": 1.3741776315789473,
+          "finishKey": "v14|5|light|weak|smooth|0.3|0.69|assets/images/1798195762150_imgcreate_02343__2.png|assets/matte/panel_eb5302fb374b4cf5ac34_fmask_wand.png",
+          "finishMaskPath": "assets/matte/panel_eb5302fb374b4cf5ac34_fmask_wand.png"
         }
       ],
       "bubbles": [
@@ -1119,12 +1141,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798196018288_imgcreate_02331__2.png",
-          "mangaImagePath": "assets/manga/panel_7e568f90753d46a6a030_main.png",
+          "mangaImagePath": "assets/manga/panel_7e568f90753d46a6a030_main_my4bat603.png",
           "isManga": true,
-          "mangaStamp": 1798196188658,
-          "mangaLevel": "weak",
+          "mangaStamp": 1798283054381,
+          "mangaLevel": "finish",
           "imageBrightness": 0.14,
-          "imageProtrude": false
+          "imageProtrude": false,
+          "finishKey": "v13|5|light|weak|smooth|0.3|1|assets/images/1798196018288_imgcreate_02331__2.png|assets/matte/panel_7e568f90753d46a6a030_fmask_wand.png",
+          "mangaScale": 2,
+          "finishMaskPath": "assets/matte/panel_7e568f90753d46a6a030_fmask_wand.png"
         },
         {
           "id": "panel_573734cda6134559a6cf",
@@ -1190,7 +1215,14 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798196283408_imgcreate_02335_.png",
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaImagePath": "assets/manga/panel_573734cda6134559a6cf_main_my4bateyzi.png",
+          "isManga": true,
+          "mangaLevel": "finish",
+          "mangaStamp": 1798283054700,
+          "finishKey": "v13|5|light|weak|smooth|0.3|1|assets/images/1798196283408_imgcreate_02335_.png|assets/matte/panel_573734cda6134559a6cf_fmask_wand.png",
+          "mangaScale": 2,
+          "finishMaskPath": "assets/matte/panel_573734cda6134559a6cf_fmask_wand.png"
         },
         {
           "id": "panel_0b44a56ba41e44fe819e",
@@ -1256,7 +1288,14 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798198265216_imgcreate_02325_.png",
-          "imageProtrude": false
+          "imageProtrude": false,
+          "mangaImagePath": "assets/manga/panel_0b44a56ba41e44fe819e_main_my4batkumo.png",
+          "isManga": true,
+          "mangaLevel": "finish",
+          "mangaStamp": 1798283054915,
+          "finishKey": "v13|5|light|weak|smooth|0.3|0.85|assets/images/1798198265216_imgcreate_02325_.png|assets/matte/panel_0b44a56ba41e44fe819e_fmask_wand.png",
+          "mangaScale": 1.691611842105263,
+          "finishMaskPath": "assets/matte/panel_0b44a56ba41e44fe819e_fmask_wand.png"
         }
       ],
       "bubbles": [
@@ -1679,7 +1718,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798198897098_imgcreate_02326_.png",
-          "imageBrightness": 0.19
+          "imageBrightness": 0.19,
+          "imageProtrude": false,
+          "mangaImagePath": "assets/manga/panel_18ce5180e1b04c03a12e_main_my4bduq44r.png",
+          "isManga": true,
+          "mangaLevel": "finish",
+          "mangaStamp": 1798283196366,
+          "finishKey": "v14|5|light|weak|smooth|0.3|1|assets/images/1798198897098_imgcreate_02326_.png|assets/matte/panel_18ce5180e1b04c03a12e_fmask_wand.png",
+          "mangaScale": 2,
+          "finishMaskPath": "assets/matte/panel_18ce5180e1b04c03a12e_fmask_wand.png"
         },
         {
           "id": "panel_8fb993bece5f477283c9",
@@ -1745,10 +1792,14 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798199223247_imgcreate_02330_.png",
-          "mangaImagePath": "assets/manga/panel_8fb993bece5f477283c9_main.png",
+          "mangaImagePath": "assets/manga/panel_8fb993bece5f477283c9_main_my4ackn5yi.png",
           "isManga": true,
-          "mangaStamp": 1798199235608,
-          "mangaLevel": "weak"
+          "mangaStamp": 1798281457138,
+          "mangaLevel": "finish",
+          "imageProtrude": false,
+          "finishKey": "v6|5|light|weak|smooth|0.3|1|assets/images/1798199223247_imgcreate_02330_.png|",
+          "mangaScale": 2,
+          "finishLocked": true
         },
         {
           "id": "panel_3ab346caefd34b6d886d",
@@ -1814,7 +1865,15 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798199574643_imgcreate_02325__2.png",
-          "imageBrightness": 0.09
+          "imageBrightness": 0.09,
+          "imageProtrude": false,
+          "mangaImagePath": "assets/manga/panel_3ab346caefd34b6d886d_main_my4bduxpdy.png",
+          "isManga": true,
+          "mangaLevel": "finish",
+          "mangaStamp": 1798283196640,
+          "finishKey": "v14|5|light|weak|smooth|0.3|0.54|assets/images/1798199574643_imgcreate_02325__2.png|assets/matte/panel_3ab346caefd34b6d886d_fmask_wand.png",
+          "mangaScale": 1.07421875,
+          "finishMaskPath": "assets/matte/panel_3ab346caefd34b6d886d_fmask_wand.png"
         },
         {
           "id": "panel_1df47ca062d848d68d0a",
@@ -1880,11 +1939,19 @@
           "fgToneFadeDirections": [],
           "midToneFadeDirections": [],
           "imagePath": "assets/images/1798200234586_imgcreate_02324__3.png",
-          "mangaImagePath": "assets/manga/panel_1df47ca062d848d68d0a_main.png",
-          "isManga": false,
-          "mangaStamp": 1798200260920,
-          "mangaLevel": "weak",
-          "imageBrightness": 0.19
+          "mangaImagePath": "assets/manga/panel_1df47ca062d848d68d0a_main_my4bdvfgag.png",
+          "isManga": true,
+          "mangaStamp": 1798283197368,
+          "mangaLevel": "finish",
+          "imageBrightness": 0.19,
+          "imageProtrude": false,
+          "finishKey": "v14|5|light|weak|smooth|0.3|1.26|assets/images/1798200234586_imgcreate_02324__3.png|assets/matte/panel_1df47ca062d848d68d0a_person_wand.png",
+          "matteShrink": 1,
+          "protrudeImagePath": "assets/matte/panel_1df47ca062d848d68d0a_person_wand.png",
+          "mangaProtrudePath": "assets/manga/panel_1df47ca062d848d68d0a_people_my4bdvhxeh.png",
+          "matteMaskPath": "assets/matte/panel_1df47ca062d848d68d0a_mask_wand.png",
+          "mangaScale": 2.5224609375,
+          "imageMatte": true
         }
       ],
       "bubbles": [
@@ -2086,7 +2153,7 @@
           "hasBubbleEffect": false,
           "bubbleEffectDensity": 20,
           "bubbleEffectOpacity": 0.5,
-          "hasDotCircles": true,
+          "hasDotCircles": false,
           "dotCircleCount": 24,
           "dotCircleOpacity": 0.7,
           "dotCircleSeed": 0,
@@ -2110,7 +2177,25 @@
           "imagePath": "assets/images/1798200668399_imgcreate_02343__3.png",
           "protrudeImagePath": "assets/matte/panel_05a303bdfa9744859d6a_person_wand.png",
           "matteMaskPath": "assets/matte/panel_05a303bdfa9744859d6a_mask_wand.png",
-          "imageMatte": true
+          "imageMatte": true,
+          "mangaImagePath": "assets/manga/panel_05a303bdfa9744859d6a_main.png",
+          "mangaProtrudePath": "assets/manga/panel_05a303bdfa9744859d6a_people.png",
+          "isManga": false,
+          "mangaLevel": "weak",
+          "mangaStamp": 1798284236082,
+          "backgroundImageFit": "tile",
+          "backgroundImageScale": 1,
+          "backgroundImageRotation": 0,
+          "backgroundImagePath": "builtin://st-fx-kira-burst",
+          "hasSparkleEffect": true,
+          "sparkleCount": 47,
+          "sparkleColor": "white",
+          "sparkleSize": 1.35,
+          "sparkleOpacity": 0.8,
+          "sparkleSeed": 1,
+          "midToneProtrude": true,
+          "fgToneProtrude": false,
+          "sparkleProtrude": true
         },
         {
           "id": "panel_592927b461ef4881bb69",
@@ -2175,7 +2260,9 @@
           "backgroundImageOpacity": 1,
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
-          "midToneFadeDirections": []
+          "midToneFadeDirections": [],
+          "hasSparkleEffect": true,
+          "sparkleColor": "white"
         },
         {
           "id": "panel_86f1725b4d8e4e468062",
@@ -2240,14 +2327,18 @@
           "backgroundImageOpacity": 1,
           "backgroundImageFadeDirections": [],
           "fgToneFadeDirections": [],
-          "midToneFadeDirections": []
+          "midToneFadeDirections": [],
+          "backgroundImageFit": "tile",
+          "backgroundImageScale": 0.45,
+          "backgroundImageRotation": 0,
+          "backgroundImagePath": "builtin://st-fx-kira-burst"
         }
       ],
       "bubbles": [
         {
           "type": "rounded",
-          "x": 32.05223857936011,
-          "y": 10.529850911075982,
+          "x": 75.05223857936011,
+          "y": 278.529850911076,
           "width": 167.16418056125661,
           "height": 273.99999999999994,
           "fontSize": 23,
