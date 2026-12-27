@@ -1,0 +1,102 @@
+{
+  "format": "gousei-project",
+  "version": 1,
+  "name": "gousei-project",
+  "createdAt": "2026-12-27T14:55:55.373Z",
+  "items": [
+    {
+      "id": "bmy5z13ob001z9mynw",
+      "kind": "background",
+      "name": "imgcreate_02336__2",
+      "width": 768,
+      "height": 1344,
+      "createdAt": "2026-12-27T14:56:18.395Z",
+      "updatedAt": "2026-12-27T15:03:03.842Z",
+      "adjust": {
+        "gray": true,
+        "brightness": 25,
+        "contrast": -35,
+        "saturation": 0,
+        "blur": 0,
+        "flip": false,
+        "levels": 0,
+        "dots": 0,
+        "lines": 0,
+        "lineWidth": 1,
+        "upscale": 1,
+        "dirFrom": "bottom",
+        "dirBlur": 6,
+        "dirReach": 0.6
+      }
+    },
+    {
+      "id": "cmy5z4edn002cv5vi1",
+      "kind": "person",
+      "name": "imgcreate_02331__4",
+      "width": 768,
+      "height": 1344,
+      "createdAt": "2026-12-27T14:58:52.235Z",
+      "updatedAt": "2026-12-27T15:00:32.015Z",
+      "character": "俺",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          248,
+          249,
+          248
+        ],
+        "params": {
+          "thr": 228.58700561523438,
+          "ring": 248.58700561523438,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "tmy5z805b00duy8lic",
+      "kind": "backtone",
+      "name": "集中線",
+      "width": 0,
+      "height": 0,
+      "createdAt": "2026-12-27T15:01:40.415Z",
+      "updatedAt": "2026-12-27T15:01:48.125Z",
+      "tone": {
+        "effects": [
+          {
+            "id": "fxmy5z805b00c7fe5f4",
+            "seed": 0,
+            "type": "focus",
+            "density": 180,
+            "width": 1,
+            "radius": 119,
+            "centerX": 0.5,
+            "centerY": 0.5
+          }
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "smy5z6pov0031q6k7m",
+      "name": "シーン",
+      "width": 1536,
+      "height": 2688,
+      "createdAt": "2026-12-27T15:00:40.206Z",
+      "updatedAt": "2026-12-27T15:18:25.572Z",
+      "refs": [
+        "bmy5z13ob001z9mynw",
+        "tmy5z805b00duy8lic",
+        "cmy5z4edn002cv5vi1"
+      ]
+    }
+  ],
+  "characters": [
+    "俺"
+  ]
+}
