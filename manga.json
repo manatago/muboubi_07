@@ -2154,11 +2154,11 @@
           "bubbleEffectDensity": 20,
           "bubbleEffectOpacity": 0.5,
           "hasDotCircles": true,
-          "dotCircleCount": 24,
+          "dotCircleCount": 27,
           "dotCircleOpacity": 0.7,
           "dotCircleSeed": 0,
-          "dotCircleSize": 0.8,
-          "dotCircleDensity": 1.9,
+          "dotCircleSize": 1.05,
+          "dotCircleDensity": 2.4,
           "dotCircleColor": "light-gray",
           "hasSandStorm": false,
           "sandStormDensity": 0.5,
@@ -2193,7 +2193,8 @@
           "sparkleSeed": 2,
           "midToneProtrude": true,
           "fgToneProtrude": false,
-          "sparkleProtrude": true
+          "sparkleProtrude": true,
+          "dotCircleProtrude": true
         },
         {
           "id": "panel_592927b461ef4881bb69",
