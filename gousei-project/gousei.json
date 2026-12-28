@@ -79,6 +79,152 @@
           }
         ]
       }
+    },
+    {
+      "id": "cmy6whjmd001985din",
+      "kind": "person",
+      "name": "imgcreate_02327__3",
+      "width": 832,
+      "height": 1216,
+      "createdAt": "2026-12-28T06:32:52.883Z",
+      "updatedAt": "2026-12-28T06:35:05.173Z",
+      "character": "中川",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          220,
+          219,
+          219
+        ],
+        "params": {
+          "thr": 199.2989959716797,
+          "ring": 219.2989959716797,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": false
+    },
+    {
+      "id": "cmy6wo2qr007qk5vae",
+      "kind": "person",
+      "name": "imgcreate_02340__2",
+      "width": 640,
+      "height": 1536,
+      "createdAt": "2026-12-28T06:37:57.603Z",
+      "updatedAt": "2026-12-28T06:39:44.335Z",
+      "character": "俺",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          230,
+          230,
+          230
+        ],
+        "params": {
+          "thr": 210.18499755859375,
+          "ring": 230.18499755859375,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "bmy6wvt7u00f2m2j3b",
+      "kind": "background",
+      "name": "imgcreate_02340__3",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-28T06:43:58.506Z",
+      "updatedAt": "2026-12-28T06:44:15.252Z",
+      "adjust": {
+        "gray": false,
+        "brightness": 45,
+        "contrast": -38,
+        "saturation": 0,
+        "blur": 0,
+        "flip": false
+      }
+    },
+    {
+      "id": "cmy6yav3i00jra7tjd",
+      "kind": "person",
+      "name": "imgcreate_02346_",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-28T07:23:40.396Z",
+      "updatedAt": "2026-12-28T07:25:06.917Z",
+      "character": "俺",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          241,
+          241,
+          241
+        ],
+        "params": {
+          "thr": 221.18499755859375,
+          "ring": 241.18499755859375,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "cmy6yiigc00k7inx66",
+      "kind": "person",
+      "name": "imgcreate_02345_",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-28T07:29:37.260Z",
+      "updatedAt": "2026-12-28T07:30:46.927Z",
+      "character": "中川",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          247,
+          246,
+          246
+        ],
+        "params": {
+          "thr": 226.41299438476562,
+          "ring": 246.41299438476562,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 1,
+          "whitePocketPixels": 1307
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "bmy6yljqw00lt0bouf",
+      "kind": "background",
+      "name": "imgcreate_02326__4",
+      "width": 1536,
+      "height": 640,
+      "createdAt": "2026-12-28T07:31:58.904Z",
+      "updatedAt": "2026-12-28T07:32:22.011Z",
+      "adjust": {
+        "gray": false,
+        "brightness": 49,
+        "contrast": -28,
+        "saturation": 0,
+        "blur": 0,
+        "flip": false
+      }
     }
   ],
   "scenes": [
@@ -88,15 +234,42 @@
       "width": 1536,
       "height": 2688,
       "createdAt": "2026-12-27T15:00:40.206Z",
-      "updatedAt": "2026-12-27T15:18:25.572Z",
+      "updatedAt": "2026-12-28T06:33:11.816Z",
       "refs": [
         "bmy5z13ob001z9mynw",
         "tmy5z805b00duy8lic",
         "cmy5z4edn002cv5vi1"
       ]
+    },
+    {
+      "id": "smy6ww9mx00g329a6b",
+      "name": "シーン 2",
+      "width": 2048,
+      "height": 2048,
+      "createdAt": "2026-12-28T06:44:19.785Z",
+      "updatedAt": "2026-12-28T06:46:32.101Z",
+      "refs": [
+        "bmy6wvt7u00f2m2j3b",
+        "cmy6wo2qr007qk5vae",
+        "cmy6whjmd001985din"
+      ]
+    },
+    {
+      "id": "smy6ym47z00m8fen7w",
+      "name": "シーン 3",
+      "width": 1536,
+      "height": 640,
+      "createdAt": "2026-12-28T07:32:25.439Z",
+      "updatedAt": "2026-12-28T07:33:33.660Z",
+      "refs": [
+        "bmy6yljqw00lt0bouf",
+        "cmy6yav3i00jra7tjd",
+        "cmy6yiigc00k7inx66"
+      ]
     }
   ],
   "characters": [
-    "俺"
+    "俺",
+    "中川"
   ]
 }
