@@ -225,6 +225,79 @@
         "blur": 0,
         "flip": false
       }
+    },
+    {
+      "id": "cmy77wilz001m97yz0",
+      "kind": "person",
+      "name": "imgcreate_02329__4",
+      "width": 640,
+      "height": 1536,
+      "createdAt": "2026-12-28T11:52:27.189Z",
+      "updatedAt": "2026-12-28T11:53:58.837Z",
+      "character": "俺",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          254,
+          254,
+          254
+        ],
+        "params": {
+          "thr": 234,
+          "ring": 254,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "cmy780r5k002gumnfl",
+      "kind": "person",
+      "name": "imgcreate_02334__2",
+      "width": 640,
+      "height": 1536,
+      "createdAt": "2026-12-28T11:55:44.888Z",
+      "updatedAt": "2026-12-28T11:56:41.261Z",
+      "character": "中川",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          255,
+          255,
+          255
+        ],
+        "params": {
+          "thr": 235,
+          "ring": 255,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 8,
+          "whitePocketPixels": 21278
+        }
+      },
+      "monochrome": false
+    },
+    {
+      "id": "bmy782phj003jd5gpy",
+      "kind": "background",
+      "name": "imgcreate_02331__9",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-28T11:57:16.039Z",
+      "updatedAt": "2026-12-28T11:57:36.495Z",
+      "adjust": {
+        "gray": false,
+        "brightness": 46,
+        "contrast": -41,
+        "saturation": 0,
+        "blur": 0,
+        "flip": false
+      }
     }
   ],
   "scenes": [
@@ -265,6 +338,19 @@
         "bmy6yljqw00lt0bouf",
         "cmy6yav3i00jra7tjd",
         "cmy6yiigc00k7inx66"
+      ]
+    },
+    {
+      "id": "smy7837eg00403fw7v",
+      "name": "シーン 4",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-28T11:57:39.256Z",
+      "updatedAt": "2026-12-28T11:58:37.296Z",
+      "refs": [
+        "bmy782phj003jd5gpy",
+        "cmy77wilz001m97yz0",
+        "cmy780r5k002gumnfl"
       ]
     }
   ],
